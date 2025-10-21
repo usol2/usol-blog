@@ -1,0 +1,135 @@
+/* 폰트 */
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Jua&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Gowun Dodum", "Noto Sans KR", sans-serif;
+  background-color: #fff7f8; /* 연한 분홍 배경 */
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* 로그인 */
+.login-container {
+  background: #fff;
+  padding: 40px 36px;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(255, 182, 193, 0.25);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* 제목 */
+.form-title {
+  font-family: "Jua", sans-serif;
+  text-align: center;
+  color: #ff7b9c;
+  margin-bottom: 28px;
+  font-size: 28px;
+}
+
+/* 입력 */
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.form-field label {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.form-field input {
+  padding: 12px 14px;
+  border: 1.5px solid #ffd7e0;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-field input:focus {
+  border-color: #ff91b0;
+  box-shadow: 0 0 0 3px rgba(255,145,176,0.2);
+}
+
+/* 아이디 저장 + 비밀번호 찾기 */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #555;
+  margin-top: 12px;
+}
+
+.actions .remember input {
+  margin-right: 6px;
+  accent-color: #ff91b0;
+}
+
+/* 링크 묶음 */
+.actions .links {
+  display: flex;
+  gap: 10px;
+}
+
+.actions a {
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.actions .signup-link {
+  color: #ff91b0; /* 회원가입은 연핑크 */
+}
+
+.actions .forgot {
+  color: #ff7b9c; /* 비밀번호 찾기는 진한 핑크 */
+}
+
+.actions a:hover {
+  text-decoration: underline;
+}
+
+/* 로그인 버튼 */
+.submit-btn {
+  width: 100%;
+  background-color: #ff91b0;
+  border: none;
+  color: white;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-family: "Jua", sans-serif;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.submit-btn:hover {
+  background-color: #ff7b9c;
+}
+
+.submit-btn:active {
+  transform: translateY(2px);
+}
+
+/*  */
+@media (max-width: 480px) {
+  .login-container {
+    padding: 32px 24px;
+  }
+
+  .form-title {
+    font-size: 24px;
+  }
+}
